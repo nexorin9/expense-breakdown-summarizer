@@ -1,0 +1,13 @@
+{
+  "name": "expense-breakdown-summarizer",
+  "version": "1.0.0",
+  "description": "住院费用清单通俗化翻译器",
+  "scripts": {
+    "lint": "ruff check src/",
+    "format": "ruff format src/"
+  },
+  "devDependencies": {},
+  "keywords": ["hospital", "expense", "medical", "china"],
+  "author": "",
+  "license": "MIT"
+}

@@ -1,0 +1,32 @@
+# Environment
+.env
+venv/
+.venv/
+
+# Dependencies
+node_modules/
+
+# Data and logs
+data/
+logs/
+__pycache__/
+*.pyc
+*.pyo
+
+# Testing
+.pytest_cache/
+.ruff_cache/
+coverage/
+
+# Build
+dist/
+build/
+*.egg-info/
+
+# Score and round metadata
+score.json
+
+# Temporary files
+*.tmp
+*.temp
+*.log

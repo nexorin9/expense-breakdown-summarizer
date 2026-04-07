@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "expense-breakdown-summarizer"
+version = "0.1.0"
+description = "住院费用清单通俗化翻译器"
+requires-python = ">=3.10"
+dependencies = [
+    "flask>=3.0.0",
+    "click>=8.1.0",
+    "pandas>=2.0.0",
+    "openai>=1.0.0",
+    "python-dotenv>=1.0.0",
+    "pytest>=8.0.0",
+    "ruff>=0.1.0",
+    "requests>=2.31.0",
+]
+
+[project.scripts]
+expense-summary = "cli:main"
+
+[tool.pytest.ini_options]
+testpaths = ["src/tests"]
+pythonpath = ["src", "."]
